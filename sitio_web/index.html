@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AM3 (3639) — Portal de Estudio | UNLaM Ingeniería en Informática</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="offline-math-banner" class="offline-banner" hidden>
+    <strong>Aviso:</strong> No se pudo cargar KaTeX desde Internet (estás sin conexión). El sitio y los gráficos funcionan igual, pero las fórmulas se muestran en formato LaTeX hasta recuperar conexión.
+  </div>
+
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+      <div class="brand">
+        <div class="brand-logo">∫∫</div>
+        <div>
+          <div class="brand-title">AM3 · 3639</div>
+          <div class="brand-sub">UNLaM · Ing. Informática</div>
+        </div>
+        <button class="icon-btn mobile-close" id="closeSidebar" aria-label="Cerrar menú">✕</button>
+      </div>
+
+      <div class="sidebar-progress">
+        <div class="prog-row">
+          <span>Progreso general</span>
+          <strong id="globalProgPct">0%</strong>
+        </div>
+        <div class="prog-track">
+          <div class="prog-fill" id="globalProgBar" style="width:0%"></div>
+        </div>
+        <div class="prog-detail" id="globalProgDetail">0 ejercicios · 0 semanas · 0 V/F</div>
+      </div>
+
+      <nav class="nav-scroll" id="sidebarNav"></nav>
+
+      <div class="sidebar-footer">
+        <a href="../654_3639_AnalisisMatematicoIII.pdf" target="_blank" rel="noopener" class="pdf-link">
+          📄 Programa Oficial (PDF) ↗
+        </a>
+        <div class="obsidian-note">Tus archivos <code>.md</code> siguen intactos para Obsidian.</div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Main area -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu" id="openSidebar" aria-label="Abrir menú">☰</button>
+          <div class="search-box">
+            <span class="search-ico">🔍</span>
+            <input type="search" id="globalSearch" placeholder="Buscar tema, teorema, ejercicio (ej. Lagrange, Schwarz, Fubini)..." autocomplete="off" />
+            <div class="search-results" id="searchResults" hidden></div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-ghost" id="btnPrint" title="Imprimir o guardar vista actual como PDF">🖨️ PDF / Imprimir</button>
+          <button class="btn btn-ghost" id="btnTheme" title="Cambiar modo claro/oscuro">🌙 Oscuro</button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <!-- KaTeX for crisp LaTeX math rendering -->
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <!-- Local site modules (work seamlessly via double-click file://) -->
+  <script src="content-data.js"></script>
+  <script src="graphs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

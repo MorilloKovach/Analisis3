@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "5d00993476fbef90",
+    "type": "split",
+    "children": [
+      {
+        "id": "b998ada0166c8ecc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e1fd0aaf9de656dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01_Teoria/Unidad_2_Limite_y_Continuidad.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Unidad_2_Limite_y_Continuidad"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "df746586031cc719",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb18c657f755b517",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc5f93c984ac0e37",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "7d5482df6140e4b9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "3ff69b899d65c1a9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1daca45c9320bfdb",
+    "type": "split",
+    "children": [
+      {
+        "id": "ebce7806a603059a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "469ff520f3e1113e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01_Teoria/Unidad_2_Limite_y_Continuidad.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "8cad0ebb0b614319",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01_Teoria/Unidad_2_Limite_y_Continuidad.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "b3fda4d42c5dc154",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "ca0b7b8362261f3d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "5d766ae1e90bfcab",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01_Teoria/Unidad_2_Limite_y_Continuidad.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "e1fd0aaf9de656dd",
+  "lastOpenFiles": [
+    "01_Teoria/Unidad_5_Taylor_y_Extremos.md",
+    "Resumen - Seguridad de la Información.pdf",
+    "Sin confirmar 558703.crdownload",
+    "01_Teoria/Unidad_6_Ecuaciones_Diferenciales.md",
+    "01_Teoria/Unidad_7_Integrales_Dobles.md",
+    "02_Ejercicios_Teoricos/Banco_Teorico_VF_Demostraciones_y_Contraejemplos.md",
+    "04_Simulacros_y_Resumenes/Simulacro_Final_y_Coloquio.md",
+    "03_Ejercicios_Resueltos/Practica_01_Unidades_1_2_3.md",
+    "04_Simulacros_y_Resumenes/Simulacro_Parcial_Presencial.md",
+    "01_Teoria/Unidad_2_Limite_y_Continuidad.md",
+    "01_Teoria/Unidad_1_Funciones_y_Topologia.md",
+    "03_Ejercicios_Resueltos/Practica_04_Unidades_6_7_EDO_y_Integrales.md",
+    "03_Ejercicios_Resueltos/Practica_03_Unidad_5_Taylor_y_Extremos.md",
+    "03_Ejercicios_Resueltos/Practica_02_Unidad_4_Implicitas_y_Guia_TP.md",
+    "04_Simulacros_y_Resumenes/Hoja_de_Formulas_y_Criterios.md"
+  ]
+}
